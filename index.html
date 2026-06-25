@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Habibullah — Plakat Maker & Designer</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#11151a;
+    --bg-soft:#181d24;
+    --card:#1d242c;
+    --line:rgba(255,255,255,0.08);
+    --text:#eef1f4;
+    --muted:#9aa4af;
+    --steel:#7fa8c9;
+    --amber:#e0892f;
+    --amber-soft:rgba(224,137,47,0.15);
+  }
+  body{background:var(--bg); color:var(--text); font-family:'Inter',sans-serif;}
+  .font-display{font-family:'Oswald',sans-serif; letter-spacing:0.02em;}
+  .font-mono{font-family:'JetBrains Mono',monospace;}
+  .eyebrow{font-family:'JetBrains Mono',monospace; letter-spacing:0.18em; text-transform:uppercase; font-size:0.72rem; color:var(--amber);}
+  .card{background:var(--card); border:1px solid var(--line);}
+  .grain::before{
+    content:"";
+    position:absolute; inset:0;
+    background-image:radial-gradient(circle at 1px 1px, rgba(255,255,255,0.045) 1px, transparent 0);
+    background-size:18px 18px;
+    pointer-events:none;
+  }
+  .acrylic-edge{
+    position:relative;
+    background:linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0) 40%);
+  }
+  .acrylic-edge::after{
+    content:"";
+    position:absolute; left:0; top:0; bottom:0; width:3px;
+    background:linear-gradient(180deg, var(--amber), var(--steel));
+    opacity:0.8;
+  }
+  .glow-amber{ box-shadow: 0 0 0 1px var(--amber-soft), 0 20px 60px -30px rgba(224,137,47,0.35); }
+  .underline-tick{
+    position:relative; display:inline-block;
+  }
+  .underline-tick::after{
+    content:""; position:absolute; left:0; right:0; bottom:-10px; height:2px;
+    background:linear-gradient(90deg, var(--amber), transparent);
+  }
+  .skill-tag{
+    border:1px solid var(--line); background:var(--bg-soft); color:var(--steel);
+  }
+  ::selection{ background:var(--amber); color:#11151a; }
+  .scratch-divider{
+    height:1px;
+    background:repeating-linear-gradient(90deg, var(--line) 0 8px, transparent 8px 14px);
+  }
+</style>
+</head>
+<body class="antialiased">
+
+  <!-- NAV -->
+  <nav class="sticky top-0 z-50 backdrop-blur-md" style="background:rgba(17,21,26,0.85); border-bottom:1px solid var(--line);">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="#home" class="font-display text-lg font-semibold tracking-wide text-white">HABIBULLAH<span style="color:var(--amber);">.</span></a>
+      <div class="hidden md:flex items-center gap-8 font-mono text-xs uppercase tracking-widest text-[var(--muted)]">
+        <a href="#about" class="hover:text-white transition">Profil</a>
+        <a href="#skills" class="hover:text-white transition">Keahlian</a>
+        <a href="#work" class="hover:text-white transition">Karya Plakat</a>
+        <a href="#hobby" class="hover:text-white transition">Garasi</a>
+        <a href="#contact" class="hover:text-white transition">Kontak</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="relative overflow-hidden">
+    <div class="absolute inset-0 grain"></div>
+    <div class="container mx-auto px-6 py-20 md:py-28 grid md:grid-cols-[1.2fr_0.8fr] gap-12 items-center relative">
+      <div class="space-y-7">
+        <span class="eyebrow">Plakat Designer & Maker — Tangerang Selatan</span>
+        <h1 class="font-display text-5xl md:text-6xl font-bold leading-[1.05] text-white">
+          Bikin Plakat,<br>
+          <span class="underline-tick" style="color:var(--amber);">Bukan Cuma Asal Jadi.</span>
+        </h1>
+        <p class="text-[var(--muted)] text-lg max-w-md leading-relaxed">
+          Halo, saya Habibullah. Kerja saya bikin plakat akrilik — dari mikirin desainnya, susun layout, sampai jadi barang yang siap dipajang. Sama telitinya kayak waktu lagi bongkar mesin motor di garasi.
+        </p>
+        <div class="flex flex-wrap gap-4 pt-2">
+          <a href="#work" class="font-mono text-xs uppercase tracking-widest px-6 py-3 rounded-sm" style="background:var(--amber); color:#11151a;">Lihat Karya →</a>
+          <a href="#contact" class="font-mono text-xs uppercase tracking-widest px-6 py-3 rounded-sm border" style="border-color:var(--line); color:var(--text);">Hubungi Saya</a>
+        </div>
+      </div>
+      <div class="relative flex justify-center md:justify-end">
+        <div class="absolute -inset-3 rounded-2xl" style="background:linear-gradient(135deg, var(--amber), var(--steel)); opacity:0.25; filter:blur(18px);"></div>
+        <img src="foto-profil.jpg" alt="Habibullah" class="relative w-64 md:w-80 aspect-[3/4] object-cover rounded-2xl glow-amber border" style="border-color:var(--line);">
+      </div>
+    </div>
+    <div class="scratch-divider"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-20" style="background:var(--bg-soft);">
+    <div class="container mx-auto px-6 max-w-5xl">
+      <span class="eyebrow">Tentang Saya</span>
+      <h2 class="font-display text-3xl md:text-4xl font-semibold text-white mt-2 mb-10">Profil Singkat</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="md:col-span-2 space-y-5 text-[var(--muted)] text-base leading-relaxed">
+          <p>Saya lahir di Unggan, 19 Desember 2005. Sekolahnya jalan biasa aja — SD 15 Unggan, lanjut SMP 47 Unggan, terus SMAN 5 Sijunjung. Tapi dari situ saya nemu dua hal yang sama-sama saya suka sampai sekarang: bikin plakat akrilik, sama urusan motor.</p>
+          <p>Kalau ngerjain plakat, saya biasanya mulai dari ngobrolin konsepnya dulu, mikirin bentuk dan warna yang cocok sama acara atau brand-nya, baru lanjut ke proses cetak dan finishing. Intinya pengen hasilnya bener-bener layak dipajang dan bikin yang nerima bangga.</p>
+        </div>
+        <div class="card acrylic-edge p-6 rounded-lg space-y-4">
+          <h3 class="font-display text-white text-sm uppercase tracking-wider">Data Diri</h3>
+          <dl class="font-mono text-xs space-y-3 text-[var(--muted)]">
+            <div><dt class="text-[var(--steel)]">Nama</dt><dd class="text-white">Habibullah</dd></div>
+            <div><dt class="text-[var(--steel)]">TTL</dt><dd class="text-white">Unggan, 19 Des 2005</dd></div>
+            <div><dt class="text-[var(--steel)]">Pendidikan</dt><dd class="text-white">SDN 15 Unggan → SMPN 47 Unggan → SMAN 5 Sijunjung</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="py-20">
+    <div class="container mx-auto px-6 max-w-5xl">
+      <span class="eyebrow">Keahlian</span>
+      <h2 class="font-display text-3xl md:text-4xl font-semibold text-white mt-2 mb-10">Yang Saya Kuasai</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="card acrylic-edge p-7 rounded-lg">
+          <h3 class="font-display text-white text-lg mb-2">Desain & Pembuatan Plakat Akrilik</h3>
+          <p class="text-[var(--muted)] text-sm leading-relaxed mb-4">Mulai dari nyusun layout, milih bentuk, warna, sampai font yang pas buat plakat penghargaan, sertifikat, atau sponsorship — dari ide di kertas sampai jadi barang fisik.</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-tag text-xs px-3 py-1 rounded-full font-mono">Layout Desain</span>
+            <span class="skill-tag text-xs px-3 py-1 rounded-full font-mono">Cutting Akrilik</span>
+            <span class="skill-tag text-xs px-3 py-1 rounded-full font-mono">UV Print / Finishing</span>
+          </div>
+        </div>
+        <div class="card acrylic-edge p-7 rounded-lg">
+          <h3 class="font-display text-white text-lg mb-2">Modifikasi & Perbaikan Motor</h3>
+          <p class="text-[var(--muted)] text-sm leading-relaxed mb-4">Suka banget main-main sama motor — ngerombak tampilan, benerin yang rusak, sampai bikinnya jalan lebih enak dari sebelumnya.</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-tag text-xs px-3 py-1 rounded-full font-mono">Custom Build</span>
+            <span class="skill-tag text-xs px-3 py-1 rounded-full font-mono">Perbaikan Mesin</span>
+            <span class="skill-tag text-xs px-3 py-1 rounded-full font-mono">Tuning Tampilan</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK / GALLERY -->
+  <section id="work" class="py-20" style="background:var(--bg-soft);">
+    <div class="container mx-auto px-6 max-w-6xl">
+      <span class="eyebrow">Portofolio Karya</span>
+      <h2 class="font-display text-3xl md:text-4xl font-semibold text-white mt-2 mb-10">Galeri Plakat</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <div class="card rounded-lg overflow-hidden group">
+          <div class="overflow-hidden"><img src="karya1.jpg" class="w-full h-56 object-cover group-hover:scale-105 transition duration-500"></div>
+          <div class="p-5">
+            <span class="font-mono text-xs" style="color:var(--amber);">PLAKAT APRESIASI</span>
+            <h3 class="font-display text-white text-base mt-1">Plakat Penghargaan PKM Universitas</h3>
+            <p class="text-[var(--muted)] text-xs mt-2 leading-relaxed">Bentuknya meruncing dengan sentuhan biru tua, dibuat khusus buat acara pengabdian masyarakat program pascasarjana.</p>
+          </div>
+        </div>
+
+        <div class="card rounded-lg overflow-hidden group">
+          <div class="overflow-hidden"><img src="karya2.jpg" class="w-full h-56 object-cover group-hover:scale-105 transition duration-500"></div>
+          <div class="p-5">
+            <span class="font-mono text-xs" style="color:var(--amber);">PLAKAT SEGI BANYAK</span>
+            <h3 class="font-display text-white text-base mt-1">Plakat Terima Kasih Daurah Tafsir</h3>
+            <p class="text-[var(--muted)] text-xs mt-2 leading-relaxed">Bentuk segi sepuluh warna merah marun, logo-logo lembaganya disusun rapi di atas dudukan akrilik bening.</p>
+          </div>
+        </div>
+
+        <div class="card rounded-lg overflow-hidden group">
+          <div class="overflow-hidden"><img src="karya3.jpg" class="w-full h-56 object-cover group-hover:scale-105 transition duration-500"></div>
+          <div class="p-5">
+            <span class="font-mono text-xs" style="color:var(--amber);">PLAKAT ANGKA</span>
+            <h3 class="font-display text-white text-base mt-1">Plakat Apresiasi "10 Years Partnership"</h3>
+            <p class="text-[var(--muted)] text-xs mt-2 leading-relaxed">Bentuk angka custom dipadu nameplate metalik, dibuat buat rayain kerja sama bisnis yang udah jalan lama.</p>
+          </div>
+        </div>
+
+        <div class="card rounded-lg overflow-hidden group">
+          <div class="overflow-hidden"><img src="karya4.jpg" class="w-full h-56 object-cover group-hover:scale-105 transition duration-500"></div>
+          <div class="p-5">
+            <span class="font-mono text-xs" style="color:var(--amber);">PLAKAT BOX MEWAH</span>
+            <h3 class="font-display text-white text-base mt-1">Sertifikat Sustainability dalam Box Kayu</h3>
+            <p class="text-[var(--muted)] text-xs mt-2 leading-relaxed">Plat metalik emas dipasang di kotak kayu hitam berengsel — kesannya jadi lebih mewah buat sertifikat korporat.</p>
+          </div>
+        </div>
+
+        <div class="card rounded-lg overflow-hidden group md:col-span-2">
+          <div class="overflow-hidden"><img src="karya5.jpg" class="w-full h-56 object-cover group-hover:scale-105 transition duration-500"></div>
+          <div class="p-5">
+            <span class="font-mono text-xs" style="color:var(--amber);">SERI PLAKAT SPONSOR</span>
+            <h3 class="font-display text-white text-base mt-1">Set Plakat Sponsor Appreciation — Leadership Forum</h3>
+            <p class="text-[var(--muted)] text-xs mt-2 leading-relaxed">Bikin beberapa plakat sekaligus buat satu acara, tapi tetep dijaga konsisten desainnya di tiap unit biar nggak ada yang beda sendiri.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOBBY -->
+  <section id="hobby" class="py-20">
+    <div class="container mx-auto px-6 max-w-4xl">
+      <span class="eyebrow">Di Luar Plakat</span>
+      <h2 class="font-display text-3xl md:text-4xl font-semibold text-white mt-2 mb-8">Garasi & Hobi</h2>
+      <div class="card acrylic-edge p-8 rounded-lg flex flex-col md:flex-row gap-6 items-start">
+        <div class="font-display text-5xl" style="color:var(--amber);">🏁</div>
+        <div>
+          <h3 class="font-display text-white text-xl mb-2">Merombak & Memperbaiki Motor</h3>
+          <p class="text-[var(--muted)] text-sm leading-relaxed">Di luar bikin plakat, saya juga betah lama-lama di garasi — ngerombak tampilan motor sampai benerin yang rusak biar makin enak dipakai. Telitinya sama aja kayak waktu motong akrilik, cuma alatnya beda.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20" style="background:var(--bg-soft);">
+    <div class="container mx-auto px-6 max-w-xl text-center">
+      <span class="eyebrow">Hubungi Saya</span>
+      <h2 class="font-display text-3xl md:text-4xl font-semibold text-white mt-2 mb-6">Yuk, Ngobrol Dulu</h2>
+      <p class="text-[var(--muted)] mb-8">Lagi butuh plakat buat acara, penghargaan, atau sponsorship? Tinggal chat aja, kita diskusiin desainnya bareng.</p>
+
+      <div class="card acrylic-edge rounded-lg p-6 text-left space-y-4 mb-8">
+        <div class="flex items-center gap-3 text-sm font-mono">
+          <span class="w-20 text-[var(--steel)]">Email</span>
+          <a href="mailto:habibbullah64@gmail.com" class="text-white hover:underline">habibbullah64@gmail.com</a>
+        </div>
+        <div class="flex items-center gap-3 text-sm font-mono">
+          <span class="w-20 text-[var(--steel)]">WhatsApp</span>
+          <a href="https://wa.me/6285314919252" target="_blank" class="text-white hover:underline">0853-1491-9252</a>
+        </div>
+        <div class="flex items-center gap-3 text-sm font-mono">
+          <span class="w-20 text-[var(--steel)]">Domisili</span>
+          <span class="text-white">Tangerang Selatan, Banten</span>
+        </div>
+      </div>
+
+      <a href="https://wa.me/6285314919252" target="_blank" class="inline-block font-mono text-xs uppercase tracking-widest px-8 py-3 rounded-sm" style="background:var(--amber); color:#11151a;">Chat via WhatsApp</a>
+    </div>
+  </section>
+
+  <footer class="py-6 text-center text-xs font-mono text-[var(--muted)]" style="border-top:1px solid var(--line);">
+    © 2026 Habibullah. Dibuat sambil ngedengerin musik bengkel.
+  </footer>
+
+</body>
+</html>
